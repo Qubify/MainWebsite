@@ -1,15 +1,7 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
 
 @layer base {
   :root {
@@ -37,8 +29,12 @@
     --chart-3: 197 37% 24%;
     --chart-4: 43 74% 66%;
     --chart-5: 27 87% 67%;
+    --base-green: 66 98% 80%; /* #D1F701 converted to HSL */
+    --base-purple: 249 98% 63%; /* #5945FD converted to HSL */
     --radius: 0.5rem;
+    --font-manrope: 'Manrope', sans-serif;
   }
+
   .dark {
     --background: 0 0% 3.9%;
     --foreground: 0 0% 98%;
@@ -64,15 +60,17 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+    --base-green: 66 98% 80%; /* Light green */
+    --base-purple: 249 98% 63%; /* Deep purple */
   }
-}
+  body {
+    font-family: var(--font-manrope);
+  }
 
-
-
-@layer base {
   * {
     @apply border-border;
   }
+
   body {
     @apply bg-background text-foreground;
   }

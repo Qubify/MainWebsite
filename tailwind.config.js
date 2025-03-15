@@ -1,9 +1,25 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-    darkMode: ['class'],
-    content: ['./app/**/*.{js,jsx,ts,tsx,mdx}'], // Scan files in the 'app' directory
+  darkMode: ['class'], // Enable dark mode using the 'class' strategy
+  content: [
+    './app/**/*.{js,jsx,ts,tsx,mdx}',
+    './pages/**/*.{js,ts,jsx,tsx,mdx}',
+    './components/**/*.{js,ts,jsx,tsx,mdx}',
+  ],
   theme: {
   	extend: {
+  		fontFamily: {
+  			manrope: [
+  				'var(--font-manrope)',
+  				'sans-serif'
+  			]
+  		},
+  		boxShadow: {
+  			'custom-light': '1px 1px 10px 0px rgba(0, 0, 0, 0.15)'
+  		},
+  		backgroundImage: {
+  			'custom-gradient': 'linear-gradient(111deg, #5945FD 7.35%, #E054F7 103.44%)'
+  		},
   		borderRadius: {
   			lg: 'var(--radius)',
   			md: 'calc(var(--radius) - 2px)',
@@ -49,9 +65,33 @@ module.exports = {
   				'3': 'hsl(var(--chart-3))',
   				'4': 'hsl(var(--chart-4))',
   				'5': 'hsl(var(--chart-5))'
+  			},
+  			'base-green': '#D1F701',
+  			'base-purple': '#5945FD'
+  		},
+  		keyframes: {
+  			'accordion-down': {
+  				from: {
+  					height: '0'
+  				},
+  				to: {
+  					height: 'var(--radix-accordion-content-height)'
+  				}
+  			},
+  			'accordion-up': {
+  				from: {
+  					height: 'var(--radix-accordion-content-height)'
+  				},
+  				to: {
+  					height: '0'
+  				}
   			}
+  		},
+  		animation: {
+  			'accordion-down': 'accordion-down 0.2s ease-out',
+  			'accordion-up': 'accordion-up 0.2s ease-out'
   		}
   	}
   },
-  plugins: [require("tailwindcss-animate")],
+  plugins: [require('tailwindcss-animate')],
 };
