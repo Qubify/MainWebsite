@@ -1,46 +1,8 @@
 import React from 'react';
 import { InfiniteMovingCards } from '../ui/infinite-moving-cards';
+import { testimonials } from '@/constants/testimonials';
 
 const Testimonials = () => {
-  // Testimonial data
-  const testimonials = [
-    {
-      id: 1,
-      quote:
-        'The tenant management tools are fantastic. Communication is seamless, and keeping track of leases and payments has never been easier. Highly recommend Azura!',
-      name: 'JIMMY COOPER',
-      title: 'CTO',
-    },
-    {
-      id: 2,
-      quote:
-        'The tenant management tools are fantastic. Communication is seamless, and keeping track of leases and payments has never been easier. Highly recommend Azura!',
-      name: 'JIMMY COOPER',
-      title: 'CTO',
-    },
-    {
-      id: 3,
-      quote:
-        'The tenant management tools are fantastic. Communication is seamless, and keeping track of leases and payments has never been easier. Highly recommend Azura!',
-      name: 'JIMMY COOPER',
-      title: 'CTO',
-    },
-    {
-      id: 4,
-      quote:
-        'The tenant management tools are fantastic. Communication is seamless, and keeping track of leases and payments has never been easier. Highly recommend Azura!',
-      name: 'JIMMY COOPER',
-      title: 'CTO',
-    },
-    {
-      id: 5,
-      quote:
-        'The tenant management tools are fantastic. Communication is seamless, and keeping track of leases and payments has never been easier. Highly recommend Azura!',
-      name: 'JIMMY COOPER',
-      title: 'CTO',
-    },
-  ];
-
   return (
     <div className="w-full py-12 bg-white">
       <div className="w-full px-0">
