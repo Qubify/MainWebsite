@@ -1,3 +1,4 @@
+import ContactUs from '@/components/main/ContactUs';
 import FAQ from '@/components/main/FAQ';
 import Solutions from '@/components/main/Solutions';
 import Testimonials from '@/components/main/Testimonials';
@@ -14,6 +15,7 @@ export default function Home() {
       <WhyUs />
       <FAQ />
       <Testimonials />
+      <ContactUs />
     </div>
   );
 }
