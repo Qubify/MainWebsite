@@ -9,7 +9,7 @@ import { faqData } from '@/constants/faq';
 
 const FAQ = () => {
   return (
-    <div className="w-full max-full mx-auto p-6 px-8">
+    <div className="w-full max-full mx-auto p-6 px-32 ">
       <div className="flex flex-col md:flex-row">
         {/* Left side - FAQ header */}
         <div className="md:w-1/3 mb-8 md:mb-0 md:pr-8">
