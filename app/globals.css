@@ -75,3 +75,32 @@
     @apply bg-background text-foreground;
   }
 }
+
+/* For Webkit browsers (Chrome, Safari, newer versions of Opera) */
+::-webkit-scrollbar {
+  width: 2px; /* thin scrollbar width */
+}
+
+::-webkit-scrollbar-track {
+  background-color: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: hsl(var(--base-green));
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: hsl(var(--base-green));
+}
+
+/* For Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: hsl(var(--base-green)) transparent;
+}
+
+/* For Edge and IE */
+body {
+  -ms-overflow-style: auto;
+}
