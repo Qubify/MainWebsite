@@ -12,7 +12,7 @@ export default function Home() {
   return (
     <div className="flex flex-col w-full h-full justify-center gap-16">
       <QubifyHeroSection />
-      <TrustedByComponent />
+      {/* <TrustedByComponent /> */}
       <AboutUs />
       <Solutions />
       <WhyUs />

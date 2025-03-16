@@ -1,5 +1,5 @@
-import Image from "next/image";
-import React from "react";
+import Image from 'next/image';
+import React from 'react';
 
 const QubifyHeroSection = () => {
   return (
@@ -43,10 +43,10 @@ const QubifyHeroSection = () => {
 
         {/* Buttons */}
         <div className="flex justify-center gap-4 mb-16">
-          <button className="bg-lime-400 hover:bg-lime-500 text-black font-medium py-3 px-8 rounded-full">
+          <button className="bg-base-green hover:bg-opacity-90 text-black font-medium py-3 px-8 rounded-full">
             Get In Touch
           </button>
-          <button className="bg-indigo-500 hover:bg-indigo-600 text-white font-medium py-3 px-8 rounded-full">
+          <button className="bg-base-purple hover:bg-opacity-90 text-white font-medium py-3 px-8 rounded-full">
             Request a demo
           </button>
         </div>
@@ -56,7 +56,7 @@ const QubifyHeroSection = () => {
           {/* Stats Pill on Left */}
           <div className="absolute -left-24 top-24 bg-white rounded-2xl p-4 shadow-lg">
             <div className="flex items-center mb-1">
-              <div className="w-6 h-6 rounded-full bg-lime-400 flex items-center justify-center mr-2">
+              <div className="w-6 h-6 rounded-full bg-base-green flex items-center justify-center mr-2">
                 <svg className="w-3 h-3" viewBox="0 0 12 12" fill="none">
                   <path
                     d="M6 10V2M6 2L2 6M6 2L10 6"
@@ -71,7 +71,7 @@ const QubifyHeroSection = () => {
             <div className="text-gray-700 text-sm">Total Income</div>
             <div className="font-bold text-2xl">$234.98K</div>
             <div className="flex items-center mt-1">
-              <div className="w-6 h-6 rounded-full bg-lime-400 flex items-center justify-center mr-2">
+              <div className="w-6 h-6 rounded-full bg-base-green flex items-center justify-center mr-2">
                 <svg className="w-3 h-3" viewBox="0 0 12 12" fill="none">
                   <path
                     d="M6 10V2M6 2L2 6M6 2L10 6"

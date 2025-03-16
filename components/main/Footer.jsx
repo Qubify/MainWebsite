@@ -6,13 +6,13 @@ import { FaFacebookF, FaTwitter, FaInstagram, FaYoutube } from 'react-icons/fa';
 const Footer = () => {
   return (
     <footer className="border-t border-gray-200 py-12 bg-[#F0F0F2]">
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto px-4 pl-12">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
           {/* Logo and Newsletter Section - Wider column */}
           <div className="col-span-1 md:col-span-5">
             <Link href="/">
               <Image
-                src="/Logo.png"
+                src="/Logo-black.png"
                 alt="Qubify Logo"
                 width={120}
                 height={40}

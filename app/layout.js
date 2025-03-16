@@ -1,6 +1,7 @@
 import Footer from '@/components/main/Footer';
 import './globals.css';
 import { Navbar } from '@/components/main/Navbar';
+import { Toaster } from 'sonner';
 
 export const metadata = {
   title: 'Qubify',
@@ -11,6 +12,8 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className="antialiased">
+        <Toaster richColors />
+
         <Navbar />
         {children}
         <Footer />

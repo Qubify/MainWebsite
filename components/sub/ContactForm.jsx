@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import { toast } from 'sonner';
 
 const ContactForm = () => {
   const [formData, setFormData] = useState({
@@ -8,6 +9,7 @@ const ContactForm = () => {
     email: '',
     message: '',
   });
+  const [loading, setLoading] = useState(false);
 
   const handleChange = (e) => {
     const { id, value } = e.target;
@@ -17,14 +19,52 @@ const ContactForm = () => {
     }));
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    console.log(formData);
-    setFormData({
-      name: '',
-      email: '',
-      message: '',
-    });
+
+    if (!formData.name || !formData.email || !formData.message) {
+      toast.error('Please fill out all fields');
+      return;
+    }
+
+    setLoading(true);
+
+    // Use toast.promise for async handling and notifications
+    await toast.promise(
+      new Promise(async (resolve, reject) => {
+        try {
+          const res = await fetch('/api/ContactUs', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+            },
+            body: JSON.stringify(formData),
+          });
+
+          const data = await res.json();
+
+          if (res.ok) {
+            resolve(data.message || 'Message sent successfully!');
+            setFormData({
+              name: '',
+              email: '',
+              message: '',
+            });
+          } else {
+            reject(data.message || 'Failed to send message');
+          }
+        } catch (error) {
+          reject(error.message || 'Something went wrong');
+        }
+      }),
+      {
+        loading: 'Sending message...',
+        success: (msg) => msg,
+        error: (msg) => msg,
+      }
+    );
+
+    setLoading(false);
   };
 
   return (
@@ -40,6 +80,7 @@ const ContactForm = () => {
           onChange={handleChange}
           placeholder="Name"
           className="w-full px-4 py-3 bg-white rounded-lg focus:outline-none focus:ring-2 focus:ring-base-green"
+          disabled={loading}
         />
       </div>
 
@@ -54,6 +95,7 @@ const ContactForm = () => {
           onChange={handleChange}
           placeholder="name@email.com"
           className="w-full px-4 py-3 bg-white rounded-lg focus:outline-none focus:ring-2 focus:ring-base-green"
+          disabled={loading}
         />
       </div>
 
@@ -68,14 +110,18 @@ const ContactForm = () => {
           placeholder="Message"
           rows={6}
           className="w-full px-4 py-3 bg-white rounded-lg focus:outline-none focus:ring-2 focus:ring-base-green"
+          disabled={loading}
         ></textarea>
       </div>
 
       <button
         type="submit"
-        className="w-full py-3 px-6 bg-base-green text-black font-semibold rounded-lg hover:bg-base-green/90 transition-colors"
+        className={`w-full py-3 px-6 bg-base-green text-black font-semibold rounded-lg hover:bg-base-green/90 transition-colors ${
+          loading ? 'opacity-50 cursor-not-allowed' : ''
+        }`}
+        disabled={loading}
       >
-        Submit
+        {loading ? 'Submitting...' : 'Submit'}
       </button>
     </form>
   );
