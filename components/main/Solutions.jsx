@@ -6,7 +6,7 @@ import { solutionsData } from '@/constants/solutions';
 
 const Solutions = () => {
   return (
-    <div className="container mx-auto px-8 py-16 font-manrope">
+    <div className="container mx-auto px-8 py-16 font-manrope" id="solutions">
       {/* Header Section */}
       <div className="text-center mb-12">
         <span className="bg-base-green text-black px-4 py-1 rounded-full text-sm font-medium inline-block mb-4">

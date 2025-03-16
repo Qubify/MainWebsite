@@ -6,23 +6,23 @@ export function Navbar() {
   const navItems = [
     {
       name: 'Home',
-      link: '/',
+      link: '#home',
     },
     {
       name: 'About Us',
-      link: '/about',
+      link: '#about',
     },
     {
       name: 'Solutions',
-      link: '/solutions',
+      link: '#solutions',
     },
     {
       name: 'Why us',
-      link: '/why-us',
+      link: '#why-us',
     },
     {
       name: 'Contact',
-      link: '/contact',
+      link: '#contact',
     },
   ];
 

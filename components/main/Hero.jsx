@@ -3,7 +3,7 @@ import React from 'react';
 
 const QubifyHeroSection = () => {
   return (
-    <div className="bg-gray-50 min-h-screen">
+    <div className="bg-gray-50 min-h-screen" id="home">
       {/* Hero Section */}
       <div className="container mx-auto px-4 pt-16 mt-20">
         {/* Tag line */}

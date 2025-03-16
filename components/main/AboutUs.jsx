@@ -29,7 +29,7 @@ const AboutUs = () => {
   ];
 
   return (
-    <div className="container mx-auto py-16 px-6 md:px-8">
+    <div className="container mx-auto py-16 px-6 md:px-8" id="about">
       <div className="flex flex-col lg:flex-row items-center justify-between gap-12">
         {/* Left side content */}
         <div className="w-full lg:w-1/2">

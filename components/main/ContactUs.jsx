@@ -6,7 +6,7 @@ import ContactForm from '../sub/ContactForm';
 
 const ContactUs = () => {
   return (
-    <div className="relative w-full py-16 overflow-hidden">
+    <div className="relative w-full py-16 overflow-hidden" id="contact">
       <div className="relative z-10 max-w-6xl mx-auto px-4">
         <div className="relative bg-black backdrop-blur-sm rounded-3xl p-12 shadow-xl border border-gray-800 overflow-hidden">
           {/* Grid Background Pattern moved inside the form container */}
