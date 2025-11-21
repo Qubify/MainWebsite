@@ -210,5 +210,5 @@ Let's discuss how Qubify Innovations can help transform your business.
 
 📍 **Address**: [Company Address Here]\
 📞 **Phone**: [Phone Number]\
-✉ **Email**: [Email Address]\
-🌐 **Website**: [Website URL]
+✉ **Email**: info@qubifyin.com\
+🌐 **Website**: qubifyin.com
