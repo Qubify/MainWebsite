@@ -96,7 +96,7 @@ const ContactUs = () => {
                       />
                     </svg>
                   </div>
-                  <p className="text-white font-medium">surya@qubify.com</p>
+                  <p className="text-white font-medium">info@qubifyin.com</p>
                 </div>
               </div>
             </div>

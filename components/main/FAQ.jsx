@@ -24,7 +24,7 @@ const FAQ = () => {
             href="mailto:hari@qubify.com"
             className="text-base-purple font-medium"
           >
-            surya@qubify.com
+            info@qubifyin.com
           </a>
         </div>
 
